@@ -49,6 +49,34 @@
 
 * **parser:** add Duck.ai parser and platform detection ([9701c2a](https://github.com/Covai-Labs/decant/commit/9701c2a31fd649654fb50ecf3c14d70edee77171))
 
+## [1.18.0](https://github.com/Covai-Labs/decant/compare/v1.17.1...v1.18.0) (2026-12-23)
+
+
+### Features
+
+* **chatgpt:** support Dec 2026 DOM and paginated API ([#290](https://github.com/Covai-Labs/decant/issues/290)) ([3c84013](https://github.com/Covai-Labs/decant/commit/3c8401369ac93bfe27e398acccaa13173a4d9519))
+* **lumo,formatters:** use native JSON export and render metadata.Warning ([#285](https://github.com/Covai-Labs/decant/issues/285)) ([e66f5a9](https://github.com/Covai-Labs/decant/commit/e66f5a93cc7e657f9e7ad7bc068bd70fd43385c2))
+* **parser:** add Dola (dola.com) parser and transfer target support ([#224](https://github.com/Covai-Labs/decant/issues/224)) ([e300600](https://github.com/Covai-Labs/decant/commit/e300600c204953573a1433f81c7b25df28b88f58))
+* **popup:** add rotating tips, guard parseCache during scan, decode space entities ([#286](https://github.com/Covai-Labs/decant/issues/286)) ([b4b8598](https://github.com/Covai-Labs/decant/commit/b4b8598c9c0be75fa54703e432c433935076a505))
+
+
+### Bug Fixes
+
+* **chatgpt:** resolve AsyncImage tags via metadata.genui_components ([#241](https://github.com/Covai-Labs/decant/issues/241)) ([081b21c](https://github.com/Covai-Labs/decant/commit/081b21ce05ee7f577e0d69e686a011e5675c075a))
+* **claude:** support incognito and modern assistant DOM selectors ([#199](https://github.com/Covai-Labs/decant/issues/199)) ([ec6f61a](https://github.com/Covai-Labs/decant/commit/ec6f61ae4b91921f020843fba117d3f25f73dc74))
+* **copilot:** export full saved conversations with API and DOM fallback ([#273](https://github.com/Covai-Labs/decant/issues/273)) ([fa3505d](https://github.com/Covai-Labs/decant/commit/fa3505d67ef9c744de9024f8220211a8a124e879))
+* **decant:** synchronize standalone lockfile, format core files, and fix sync release convention ([#186](https://github.com/Covai-Labs/decant/issues/186)) ([4b03a77](https://github.com/Covai-Labs/decant/commit/4b03a7757c823d6cc11a143b80a1ea7b2b03c9ef))
+* **export:** render math spans without bare dollar delimiters ([#249](https://github.com/Covai-Labs/decant/issues/249)) ([#251](https://github.com/Covai-Labs/decant/issues/251)) ([69e058b](https://github.com/Covai-Labs/decant/commit/69e058b2abdecd36b342f6b3d14f27551b550d13))
+* **formatters:** avoid parsing currency as inline math ([#249](https://github.com/Covai-Labs/decant/issues/249)) ([#250](https://github.com/Covai-Labs/decant/issues/250)) ([f04fc08](https://github.com/Covai-Labs/decant/commit/f04fc089a01a03103886f848854a679d6cd4f321))
+* **gemini:** normalize Steps, Callout, and Elicitations XML tags in API exports ([#293](https://github.com/Covai-Labs/decant/issues/293)) ([571bb7c](https://github.com/Covai-Labs/decant/commit/571bb7cf47df3f4dd1a2d8b26b5255d9f0bc9b42))
+* **google-search-ai:** preserve turn order and use sidebar title ([#288](https://github.com/Covai-Labs/decant/issues/288)) ([1334ccd](https://github.com/Covai-Labs/decant/commit/1334ccd767ccc7ecc8db8027d8b5d733d77348c6))
+* **google-search-ai:** strip highlight boundary labels and unwrap &lt;mark&gt; tags ([#228](https://github.com/Covai-Labs/decant/issues/228)) ([f914f28](https://github.com/Covai-Labs/decant/commit/f914f28d4fcbfd62aaf5e72b7c2735d85ba16dd3))
+* **legal:** split FOSS linking exception from LICENSE for SPDX detection ([#188](https://github.com/Covai-Labs/decant/issues/188)) ([0718d17](https://github.com/Covai-Labs/decant/commit/0718d17b50b71e288a9ddb0c5f368186e3ea2fdd))
+* **lumo:** collect full virtualized message history and warn when incomplete ([#281](https://github.com/Covai-Labs/decant/issues/281)) ([c9be107](https://github.com/Covai-Labs/decant/commit/c9be1077942b28f9a15c2731c64f14ee3341196f))
+* **perplexity:** paginate thread API, extract Sources links, and clean DOM timestamps ([#209](https://github.com/Covai-Labs/decant/issues/209)) ([bdd253a](https://github.com/Covai-Labs/decant/commit/bdd253ada203866c77a5bf2f4c8d52fe1979b713))
+* preferences .doc option, Search AI entity links, and AI Studio virtualized turns ([#207](https://github.com/Covai-Labs/decant/issues/207)) ([69d6c5b](https://github.com/Covai-Labs/decant/commit/69d6c5b3d4458fabf53b9b0713788e91171b915c))
+* **qwen:** add API-first extraction and multi-block DOM fallback ([#208](https://github.com/Covai-Labs/decant/issues/208)) ([5939d3f](https://github.com/Covai-Labs/decant/commit/5939d3f335233718863f906d52d3e4aebb922911))
+
 ## [1.17.1](https://github.com/Covai-Labs/decant/compare/v1.17.0...v1.17.1) (2026-10-18)
 
 
